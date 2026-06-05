@@ -1,2 +1,2 @@
 # learning-java
-Java practice code and mini projects as I learn core programming concepts.
+Comprehensive Java learning repository covering OOP, Collections, Exception Handling, Multithreading, JDBC, and mini projects.
